@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Papas clásicas",
+    "categoria": "snack",
+    "precio": 1800
+  },
+  {
+    "id": 2,
+    "nombre": "Maní salado",
+    "categoria": "snack",
+    "precio": 1500
+  },
+  {
+    "id": 3,
+    "nombre": "Gaseosa 500ml",
+    "categoria": "bebida",
+    "precio": 1200
+  },
+  {
+    "id": 4,
+    "nombre": "Agua mineral 500ml",
+    "categoria": "bebida",
+    "precio": 900
+  },
+  {
+    "id": 5,
+    "nombre": "Barrita cereal",
+    "categoria": "snack",
+    "precio": 1000
+  },
+  {
+    "id": 6,
+    "nombre": "Jugo tetra",
+    "categoria": "bebida",
+    "precio": 1100
+  }
+]
